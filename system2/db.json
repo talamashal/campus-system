@@ -1,0 +1,582 @@
+{
+  "allowed_ids": [
+    {
+      "id": "S1001",
+      "role": "student"
+    },
+    {
+      "id": "S1002",
+      "role": "student"
+    },
+    {
+      "id": "S1003",
+      "role": "student"
+    },
+    {
+      "id": "S1004",
+      "role": "student"
+    },
+    {
+      "id": "S1005",
+      "role": "student"
+    },
+    {
+      "id": "S1006",
+      "role": "student"
+    },
+    {
+      "id": "S1005",
+      "role": "student"
+    },
+    {
+      "id": "S1006",
+      "role": "student"
+    },
+    {
+      "id": "S1007",
+      "role": "student"
+    },
+    {
+      "id": "S1008",
+      "role": "student"
+    },
+    {
+      "id": "S1009",
+      "role": "student"
+    },
+    {
+      "id": "S1010",
+      "role": "student"
+    },
+    {
+      "id": "S1011",
+      "role": "student"
+    },
+    {
+      "id": "S1012",
+      "role": "student"
+    },
+    {
+      "id": "S1013",
+      "role": "student"
+    },
+    {
+      "id": "S1014",
+      "role": "student"
+    },
+    {
+      "id": "S1015",
+      "role": "student"
+    },
+    {
+      "id": "S1016",
+      "role": "student"
+    },
+    {
+      "id": "S1017",
+      "role": "student"
+    },
+    {
+      "id": "S1018",
+      "role": "student"
+    },
+    {
+      "id": "S1019",
+      "role": "student"
+    },
+    {
+      "id": "S1020",
+      "role": "student"
+    },
+    {
+      "id": "S1021",
+      "role": "student"
+    },
+    {
+      "id": "S1022",
+      "role": "student"
+    },
+    {
+      "id": "S1023",
+      "role": "student"
+    },
+    {
+      "id": "S1024",
+      "role": "student"
+    },
+    {
+      "id": "S1025",
+      "role": "student"
+    },
+    {
+      "id": "S1026",
+      "role": "student"
+    },
+    {
+      "id": "S1027",
+      "role": "student"
+    },
+    {
+      "id": "S1028",
+      "role": "student"
+    },
+    {
+      "id": "S1029",
+      "role": "student"
+    },
+    {
+      "id": "S1030",
+      "role": "student"
+    },
+    {
+      "id": "S1031",
+      "role": "student"
+    },
+    {
+      "id": "S1032",
+      "role": "student"
+    },
+    {
+      "id": "S1033",
+      "role": "student"
+    },
+    {
+      "id": "S1034",
+      "role": "student"
+    },
+    {
+      "id": "S1035",
+      "role": "student"
+    },
+    {
+      "id": "S1036",
+      "role": "student"
+    },
+    {
+      "id": "S1037",
+      "role": "student"
+    },
+    {
+      "id": "S1038",
+      "role": "student"
+    },
+    {
+      "id": "S1039",
+      "role": "student"
+    },
+    {
+      "id": "S1040",
+      "role": "student"
+    },
+    {
+      "id": "A0909",
+      "role": "admin"
+    }
+  ],
+  "events": [
+    {
+      "id": "SP1",
+      "title": "Football Shootout",
+      "category": "Sports",
+      "points": 500,
+      "question": "How many players are on the field for one football (soccer) team?",
+      "answer": "11",
+      "answer_aliases": [
+        "11 players",
+        "eleven"
+      ]
+    },
+    {
+      "id": "SP2",
+      "title": "Basketball Free Throws",
+      "category": "Sports",
+      "points": 300,
+      "question": "How many points is a free throw worth in basketball?",
+      "answer": "1",
+      "answer_aliases": [
+        "one"
+      ]
+    },
+    {
+      "id": "SP3",
+      "title": "Table Tennis",
+      "category": "Sports",
+      "points": 250,
+      "question": "In table tennis, what is the minimum number of points needed to win a game (usual rules)?",
+      "answer": "11",
+      "answer_aliases": [
+        "eleven"
+      ]
+    },
+    {
+      "id": "SP4",
+      "title": "Sprint Challenge",
+      "category": "Sports",
+      "points": 450,
+      "question": "True or False: In a standard sprint race, false starts can disqualify the athlete.",
+      "answer": "true",
+      "answer_aliases": [
+        "t",
+        "yes",
+        "y",
+        "1",
+        "صح",
+        "صحيح"
+      ]
+    },
+    {
+      "id": "SP5",
+      "title": "Chess Blitz",
+      "category": "Sports",
+      "points": 200,
+      "question": "What is the term for a move that puts the opponent's king under direct attack?",
+      "answer": "check",
+      "answer_aliases": [
+        "in check"
+      ]
+    },
+    {
+      "id": "AC1",
+      "title": "Math Quiz",
+      "category": "Academic",
+      "points": 600,
+      "question": "What is 15 × 12?",
+      "answer": "180",
+      "answer_aliases": [
+        "one hundred eighty"
+      ]
+    },
+    {
+      "id": "AC2",
+      "title": "Programming Challenge",
+      "category": "Academic",
+      "points": 1000,
+      "question": "What is the output of this Python code?\nprint(2 ** 3)",
+      "answer": "8",
+      "answer_aliases": [
+        "eight"
+      ]
+    },
+    {
+      "id": "AC3",
+      "title": "Debate",
+      "category": "Academic",
+      "points": 400,
+      "question": "Complete the sentence: A good argument should be based on _____. (one word)",
+      "answer": "evidence",
+      "answer_aliases": []
+    },
+    {
+      "id": "AC4",
+      "title": "Science Puzzle",
+      "category": "Academic",
+      "points": 550,
+      "question": "What planet is known as the Red Planet?",
+      "answer": "mars",
+      "answer_aliases": [
+        "planet mars"
+      ]
+    },
+    {
+      "id": "AC5",
+      "title": "English Spelling Bee",
+      "category": "Academic",
+      "points": 350,
+      "question": "Spell the word meaning 'necessary'.",
+      "answer": "necessary",
+      "answer_aliases": []
+    }
+  ],
+  "participants": [
+    {
+      "type": "individual",
+      "student_id": "1001",
+      "name": "tala",
+      "events": [
+        "SP1",
+        "SP2",
+        "AC1",
+        "AC2"
+      ],
+      "event_results": {
+        "SP1": {
+          "correct": true,
+          "given": "11",
+          "earned": 500
+        },
+        "SP2": {
+          "correct": true,
+          "given": "1",
+          "earned": 300
+        },
+        "AC1": {
+          "correct": true,
+          "given": "180",
+          "earned": 600
+        },
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        }
+      },
+      "total_points": 2400,
+      "created_at": "2026-03-09 00:32:12"
+    },
+    {
+      "type": "individual",
+      "student_id": "1004",
+      "name": "lana",
+      "events": [
+        "AC2"
+      ],
+      "event_results": {
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        }
+      },
+      "total_points": 1000,
+      "created_at": "2026-03-09 00:33:11"
+    },
+    {
+      "type": "individual",
+      "student_id": "1005",
+      "name": "najwan",
+      "events": [
+        "AC1",
+        "AC2"
+      ],
+      "event_results": {
+        "AC1": {
+          "correct": true,
+          "given": "180",
+          "earned": 600
+        },
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        }
+      },
+      "total_points": 1600,
+      "created_at": "2026-03-09 00:33:49"
+    },
+    {
+      "type": "individual",
+      "student_id": "1009",
+      "name": "ismael",
+      "events": [
+        "SP1",
+        "SP4",
+        "AC1",
+        "AC2",
+        "AC4"
+      ],
+      "event_results": {
+        "SP1": {
+          "correct": true,
+          "given": "11",
+          "earned": 500
+        },
+        "SP4": {
+          "correct": true,
+          "given": "true",
+          "earned": 450
+        },
+        "AC1": {
+          "correct": true,
+          "given": "180",
+          "earned": 600
+        },
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        },
+        "AC4": {
+          "correct": true,
+          "given": "mars",
+          "earned": 550
+        }
+      },
+      "total_points": 3100,
+      "created_at": "2026-03-09 00:35:17"
+    },
+    {
+      "type": "team",
+      "captain_id": "1008",
+      "team_name": "team1",
+      "members": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "events": [
+        "SP1",
+        "SP2",
+        "SP3"
+      ],
+      "event_results": {
+        "SP1": {
+          "correct": true,
+          "given": "11",
+          "earned": 500
+        },
+        "SP2": {
+          "correct": true,
+          "given": "1",
+          "earned": 300
+        },
+        "SP3": {
+          "correct": false,
+          "given": "e",
+          "earned": 0
+        }
+      },
+      "total_points": 800,
+      "created_at": "2026-03-09 00:36:08"
+    },
+    {
+      "type": "team",
+      "captain_id": "1012",
+      "team_name": "team1",
+      "members": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "events": [
+        "SP1",
+        "SP2",
+        "AC1",
+        "AC2",
+        "AC4"
+      ],
+      "event_results": {
+        "SP1": {
+          "correct": true,
+          "given": "11",
+          "earned": 500
+        },
+        "SP2": {
+          "correct": true,
+          "given": "1",
+          "earned": 300
+        },
+        "AC1": {
+          "correct": true,
+          "given": "180",
+          "earned": 600
+        },
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        },
+        "AC4": {
+          "correct": true,
+          "given": "mars",
+          "earned": 550
+        }
+      },
+      "total_points": 2950,
+      "created_at": "2026-03-09 10:45:41"
+    },
+    {
+      "type": "individual",
+      "student_id": "1021",
+      "name": "tala",
+      "events": [
+        "AC2",
+        "AC3",
+        "AC4"
+      ],
+      "event_results": {
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        },
+        "AC3": {
+          "correct": false,
+          "given": "no",
+          "earned": 0
+        },
+        "AC4": {
+          "correct": true,
+          "given": "mars",
+          "earned": 550
+        }
+      },
+      "total_points": 1550,
+      "created_at": "2026-03-09 10:46:25"
+    },
+    {
+      "type": "individual",
+      "student_id": "1040",
+      "name": "noor",
+      "events": [
+        "AC2",
+        "AC4"
+      ],
+      "event_results": {
+        "AC2": {
+          "correct": true,
+          "given": "8",
+          "earned": 1000
+        },
+        "AC4": {
+          "correct": false,
+          "given": "earth",
+          "earned": 0
+        }
+      },
+      "total_points": 1000,
+      "created_at": "2026-03-09 10:46:57"
+    },
+    {
+      "type": "individual",
+      "student_id": "1011",
+      "name": "lana",
+      "events": [
+        "SP3",
+        "SP4",
+        "SP5"
+      ],
+      "event_results": {
+        "SP3": {
+          "correct": false,
+          "given": "maybe",
+          "earned": 0
+        },
+        "SP4": {
+          "correct": false,
+          "given": "f",
+          "earned": 0
+        },
+        "SP5": {
+          "correct": false,
+          "given": "...",
+          "earned": 0
+        }
+      },
+      "total_points": 0,
+      "created_at": "2026-03-09 10:47:52"
+    }
+  ],
+  "contact_messages": [
+    {
+      "name": "tala",
+      "email": "talamashal@uni.edu",
+      "subject": ".....",
+      "message": ".....",
+      "created_at": "2026-03-09 10:48:30"
+    }
+  ]
+}
